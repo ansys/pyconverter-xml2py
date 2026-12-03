@@ -46,7 +46,7 @@ doc = [
     "pydata_sphinx_theme==0.17.0",
     "pypandoc==1.17",
     "pytest-sphinx==0.7.1",
-    "pyyaml==6.0.3",
+    "pyyaml==6.0.4",
     "sphinx-autobuild==2024.10.3",
     "sphinx-autodoc-typehints==3.2.0",
     "sphinx-copybutton==0.5.2",
